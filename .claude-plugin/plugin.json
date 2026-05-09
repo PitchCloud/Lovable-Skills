@@ -1,0 +1,12 @@
+{
+  "name": "lovable-skills",
+  "description": "PitchCloud custom skills for Claude Code",
+  "version": "1.0.0",
+  "author": {
+    "name": "PitchCloud",
+    "email": "info@pitchcloudmanagement.com"
+  },
+  "homepage": "https://github.com/PitchCloud/Lovable-Skills",
+  "repository": "https://github.com/PitchCloud/Lovable-Skills",
+  "license": "MIT"
+}

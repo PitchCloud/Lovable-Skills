@@ -1,0 +1,23 @@
+{
+  "name": "pitchcloud-marketplace",
+  "owner": {
+    "name": "PitchCloud",
+    "email": "info@pitchcloudmanagement.com"
+  },
+  "metadata": {
+    "description": "PitchCloud skills and workflows for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lovable-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/PitchCloud/Lovable-Skills.git"
+      },
+      "description": "PitchCloud custom skills for Claude Code",
+      "version": "1.0.0",
+      "strict": false
+    }
+  ]
+}
