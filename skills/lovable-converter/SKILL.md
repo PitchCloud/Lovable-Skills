@@ -1,9 +1,9 @@
 ---
-name: example-skill
+name: lovable-converter
 description: Example skill — replace this with your first skill's trigger description
 ---
 
-# Example Skill
+# Lovable Converter
 
 This is a placeholder skill. Replace this file with your actual skill content.
 
